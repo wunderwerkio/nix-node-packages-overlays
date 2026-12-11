@@ -1,6 +1,6 @@
 final: prev: let
-  version = "9.15.2";
-  sha256 = "sha256-AiMJuzE1kUK2W/qIngQG0u69Ws//ykfmlErPKdnWpms=";
+  version = "12.29.0";
+  sha256 = "sha256-RUilKqn/xs/g5sT5yzzSGlUXQ/LpRiurjrU95nqJyNY=";
   lib = import ../lib {pkgs = prev;};
 in
   lib.overlayNodePackages {
